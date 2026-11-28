@@ -11,6 +11,9 @@ in driving website traffic and conversions.
 Business Question:
 Which acquisition channels generate the highest number of
 users, sessions, and purchases?
+
+Note: traffic_source.source is the user's FIRST acquisition source.
+All later sessions and purchases are credited to it (first-touch view).
 ===============================================================================
 */
 
