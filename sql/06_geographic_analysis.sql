@@ -18,7 +18,7 @@ SELECT
     ) AS revenue
 
 FROM
-`project.dataset.events_*`
+`bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
 
 GROUP BY geo.country
 
