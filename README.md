@@ -165,6 +165,21 @@ The following observations are based on the Looker Studio dashboard for June 21â
 
 ---
 
+## Limitations
+
+- **Obfuscated sources:** In this public GA4 sample, 36% of revenue from the top five
+  traffic sources comes from values Google has obfuscated for privacy (`<Other>` and
+  `(data deleted)`), so their true channel is unknown. Channel rankings should be treated
+  as indicative, not as a basis for budget decisions on their own.
+- **First-touch only:** Channel analysis (`03_marketing_channel.sql`) uses
+  `traffic_source.source`, which is the user's *first* acquisition source. Later sessions
+  and purchases are credited to that first channel, so channels that close sales
+  (last touch) may be under-credited.
+- **Likely self-referral:** The store's own domain (`shop.googlemerchandisestore.com`)
+  appears as a traffic source, which usually indicates a tracking set-up issue
+  (e.g. users returning via checkout or redirect). This is a likely explanation, not a
+  confirmed one.
+
 ## Future Enhancements
 
 - Customer Segmentation
