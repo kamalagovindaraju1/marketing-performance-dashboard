@@ -16,7 +16,7 @@ users, sessions, and purchases?
 
 SELECT
 
-    traffic_source.source AS marketing_channel,
+    traffic_source.source AS first_touch_source,,
 
     COUNT(DISTINCT user_pseudo_id) AS total_users,
 
@@ -30,7 +30,7 @@ SELECT
     ) AS revenue
 
 FROM
-    `project.dataset.events_*`
+    `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
 
 GROUP BY
     marketing_channel
