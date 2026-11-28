@@ -24,7 +24,7 @@ SELECT
     COUNTIF(event_name = 'first_visit') AS new_users
 
 FROM
-    `project.dataset.events_*`
+    `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
 
 GROUP BY
     event_day
