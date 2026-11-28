@@ -24,7 +24,7 @@ SELECT
      WHERE key='page_location') AS page_location
 
 FROM
-`project.dataset.events_*`
+`bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*``
 
 WHERE event_name='page_view'
 
