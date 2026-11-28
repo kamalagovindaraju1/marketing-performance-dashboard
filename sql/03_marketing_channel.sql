@@ -33,7 +33,7 @@ FROM
     `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
 
 GROUP BY
-    marketing_channel
+   first_touch_source
 
 ORDER BY
     revenue DESC;
