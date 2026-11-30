@@ -1,6 +1,13 @@
 /*
 ===============================================================================
 Device Category Analysis
+
+Business Question:
+Which device types bring the most users, sessions, purchases and revenue?
+
+Note: Device user counts sum to 274,362, versus 270,154 unique users overall.
+4,208 IDs (1.56%) appear under more than one device type, so device totals
+slightly overcount users. The difference is small, so the split is reliable.
 ===============================================================================
 */
 
