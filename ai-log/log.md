@@ -16,3 +16,5 @@ I explain it, run it, validate it, and write the conclusion. Time saved was not 
 | 8 | 08_revenue_analysis.sql | Tutorial/AI draft | Label | Same first-touch label issue | Renamed; AOV $60–66 |
 | 9 | 09_last_touch_attribution.sql | Claude | Totals = 5,692 purchases, $362,165 | None in SQL; result shows self-referral takes 60.1% | Documented as tracking issue |
 | 10 | 10_sequential_funnel.sql | Claude | Prediction (purchasers fall) | Strict "first time only" rule — lower bound | In-order buyers 2,356–4,419 |
+
+Note: "Queries 02 to 08 all used a placeholder table, project.dataset, which I replaced with the real GA4 table. Where I renamed a column, I also updated GROUP BY and ORDER BY to match."
