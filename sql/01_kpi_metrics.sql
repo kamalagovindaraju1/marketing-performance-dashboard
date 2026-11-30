@@ -1,6 +1,9 @@
 -- Marketing Performance KPI Summary
 -- Source: Public GA4 sample ecommerce dataset
--- Note: These results are separate from the Looker Studio dashboard.
+-- Note: These results are separate from the Looker Studio dashboard
+-- About 95% of users are new (257,462 of 270,154), so the store relies heavily on acquiring new visitors. 
+--Repeat visits may be undercounted because IDs are cookie-based. 
+--Retention through email and remarketing is a likely growth opportunity, not yet tested.
 
 WITH session_flags AS (
     SELECT
