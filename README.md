@@ -5,6 +5,10 @@
 ## Business question
 Where does the online store lose shoppers, which channels really drive revenue, and what should the marketing team test first?
 
+![Dashboard preview — live GA4 Demo Account, Jun–Jul 2026](images/dashboard-preview.png)
+
+[**Open the interactive Looker Studio dashboard**](https://datastudio.google.com/reporting/a4e52bc2-223f-4736-a768-97ffa9d0c3e7/page/rY73F)
+
 ## Data
 - **SQL analysis:** Google's public GA4 sample, `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*` — Google Merchandise Store, 1 Nov 2020 – 31 Jan 2021. Real but obfuscated.
 - **Dashboard:** Looker Studio connected directly to the GA4 Demo Account (same store), 21 Jun – 18 Jul 2026. It is a separate data source and period, so its numbers will not match the SQL results.
