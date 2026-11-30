@@ -51,3 +51,7 @@ I wrote each business question and a prediction, used AI (Claude) or tutorial dr
 
 ## Tools
 Google BigQuery (SQL), GA4, Looker Studio, GitHub, Claude (AI-assisted drafting)
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/kamalagovindaraju/
+GitHub: https://github.com/kamalagovindaraju1
