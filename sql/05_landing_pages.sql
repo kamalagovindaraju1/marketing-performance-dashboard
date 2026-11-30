@@ -8,7 +8,7 @@ SELECT
 
     page_location,
 
-    COUNT(*) AS page_views,
+    COUNT(*) AS session,
 
     COUNT(DISTINCT user_pseudo_id) AS users
 
@@ -24,14 +24,14 @@ SELECT
      WHERE key='page_location') AS page_location
 
 FROM
-`bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*``
+`bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
 
-WHERE event_name='page_view'
+WHERE event_name='session_start'
 
 )
 
 GROUP BY page_location
 
-ORDER BY page_views DESC
+ORDER BY session DESC
 
 LIMIT 10;
