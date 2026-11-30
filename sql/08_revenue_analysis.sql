@@ -1,12 +1,13 @@
 /*
 ===============================================================================
-Revenue by Marketing Channel
+Revenue by first_touch_source
+ Average order value is similar across first-touch sources, $60 to $66, so channels differ mainly in how many buyers they bring, not in order size. The store's own domain, highest at $66.36, is likely a self-referral, not a real channel.
 ===============================================================================
 */
 
 SELECT
 
-    traffic_source.source AS marketing_channel,
+    traffic_source.source AS first_touch_source,
 
     ROUND(
         SUM(ecommerce.purchase_revenue),
@@ -24,8 +25,8 @@ SELECT
     ) AS average_order_value
 
 FROM
-`project.dataset.events_*`
+`bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
 
-GROUP BY marketing_channel
+GROUP BY first_touch_source
 
 ORDER BY revenue DESC;
